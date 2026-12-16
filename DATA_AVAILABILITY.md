@@ -46,7 +46,7 @@ Data/
 | `MetaData.xlsx` | Study-specific **derived** sample annotation workbook: `Sheet1`, columns `GSM`, `Treatment`, `Time (h)`; 48 sample IDs matching the series matrix, with 24 Botrytis and 24 Mock profiles | `7de1c365ed5181ecd7cc895b7d77115ee1074f4ca3b03c10d08b6f5e3ddc6d7b` |
 | `GPL10840_table.txt` | CATMA probe-to-locus mapping table for [GPL10840](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL10840); required fields `ID`, `Chrom`, `TAIR9_best`, `TAIR9_others`, `SEQUENCE`, `ORF`, `SPOT_ID` | `064ace3b9d075e90b7050918bc80f5e717185e15f334dcd09afd165f3e9a4ec7` |
 | `Araport11_GFF3_genes_transposons.20240331.gff` | Versioned Araport11/TAIR reference annotation from the [TAIR March 2024 release archived at Zenodo](https://zenodo.org/records/15889083); **decompress the `.gff.gz` file** | `c743f31ff5f71dfaf7b257b7820df9bbdc2e804b7fa2496934388e07a38a428f` |
-| `ATH_GO_GOSLIM.txt` | TAIR GO annotations from the [same March 2024 release](https://zenodo.org/records/15889083); header in the analyzed file reports `Last Updated: 2024-04-01`; **decompress `.txt.gz`** | `391122a719731ecb24df8ee494c7a3ac5bbd647741690517b2f775b98a44b5d1` |
+| `ATH_GO_GOSLIM.txt` | TAIR GO annotations from the [same March 2024 release](https://zenodo.org/records/15889083); header in the analyzed file reports `Last Updated: 2024-04-01`; **extract the ZIP archive despite its `.gz` suffix** | `391122a719731ecb24df8ee494c7a3ac5bbd647741690517b2f775b98a44b5d1` |
 
 **Checksum scope:** These SHA-256 values were copied from recorded STEP 01A, STEP 26 and STEP 28 checks in the successfully executed notebook, not calculated from files bundled with this documentation. The reported GO TXT size was **62,079,516 bytes**. Checksums refer to the **decompressed/local files**, not to the Zenodo `.gz` archives. GEO or platform exports with different formatting may not match byte-for-byte even when biologically equivalent. Do not silently substitute newer files: the pipeline pins the reference content deliberately.
 
@@ -328,15 +328,19 @@ SHA-256 fingerprint before workflow execution.
 |---|---|
 | GEO GSE29642 | Last updated 3 October 2012 |
 | GPL10840 | CATMA Arabidopsis 30K V3, TAIR9 |
-| Araport11 GFF3 | 31 March 2024 release |
+| Araport11 GFF3 | Filename dated 31 March 2024; TAIR10.1 assembly; gene symbol and full name data generated in April 2024 |
 | ATH_GO_GOSLIM | Header: Last Updated 2024-04-01 |
 | Ensembl Plants transcript references | Release 58, TAIR10 |
 | g:Profiler | e114_eg62_p19_9dc92ac8 |
 | Archived g:Profiler retrieval | 25 October 2026, 14:48:27 UTC |
-| Original GO analysis input manifest | Created 10 November 2026 |
+| Original GO analysis input manifest | Created 25 October 2026 |
+| Archived GO input manifest used for revision | Created 10 November 2026 |
 | Published DE reference | Windram et al. (2012), Supplemental Data Set 1 |
 | org.At.tair.db | 3.21.0 |
+| OrgDb TAIR source date | 1 March 2025 |
+| OrgDb GO source date | 6 February 2025 |
 | GO.db | 3.21.0 |
+| GO.db GO source date | 6 February 2025 |
 | AnnotationDbi | 1.70.0 |
 | Bioconductor | 3.21 |
 
