@@ -1,0 +1,35 @@
+{
+  "run_id": "20261024T220530_440147Z",
+  "recorded_at_utc": "2026-10-24T22:05:30.440147+00:00",
+  "operating_system": "Windows-10-10.0.19045-SP0",
+  "software_versions": {
+    "Python": "3.13.9",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.6",
+    "openpyxl": "3.1.5"
+  },
+  "input_files": {
+    "expression": {
+      "filename": "GSE29642_series_matrix.txt",
+      "path": "D:\\Postdoc_Research\\GSE29642_Analysis.Botrytis_TimeCourse\\Data\\01_Raw_Data\\GSE29642_series_matrix.txt",
+      "size_bytes": 18040352,
+      "sha256": "115c0aa25b9fd6d2e7461de8d3c40b4bc02e61f25eb6ec4c89d261c71ca32ce6"
+    },
+    "metadata": {
+      "filename": "MetaData.xlsx",
+      "path": "D:\\Postdoc_Research\\GSE29642_Analysis.Botrytis_TimeCourse\\Data\\01_Raw_Data\\MetaData.xlsx",
+      "size_bytes": 10099,
+      "sha256": "7de1c365ed5181ecd7cc895b7d77115ee1074f4ca3b03c10d08b6f5e3ddc6d7b"
+    },
+    "platform": {
+      "filename": "GPL10840_table.txt",
+      "path": "D:\\Postdoc_Research\\GSE29642_Analysis.Botrytis_TimeCourse\\Data\\01_Raw_Data\\GPL10840_table.txt",
+      "size_bytes": 8307408,
+      "sha256": "064ace3b9d075e90b7050918bc80f5e717185e15f334dcd09afd165f3e9a4ec7"
+    }
+  },
+  "status": "Inputs recorded; analysis completion is not certified."
+}

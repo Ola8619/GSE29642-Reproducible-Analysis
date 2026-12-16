@@ -1,0 +1,13 @@
+PC,Direction,Top_n,Effective_query,Tested_terms,Reportable_terms
+PC1,neg,100,86,1911,28
+PC1,neg,250,198,1911,37
+PC1,neg,500,385,1911,57
+PC1,pos,100,77,1911,18
+PC1,pos,250,191,1911,53
+PC1,pos,500,384,1911,58
+PC2,neg,100,81,1911,21
+PC2,neg,250,193,1911,48
+PC2,neg,500,389,1911,50
+PC2,pos,100,82,1911,18
+PC2,pos,250,202,1911,37
+PC2,pos,500,391,1911,51

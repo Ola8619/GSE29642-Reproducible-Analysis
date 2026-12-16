@@ -1,0 +1,15 @@
+PC-tail,GO_ID,Description,Selected_N,Full_N,FE,Adjusted_P,Size_support,P2_support,B3_support,GP_support,Display_role,Selected_group
+PC1+,GO:0036294,cellular response to decreased oxygen levels,29,176,11.57,1.356e-19,Yes,Yes,Yes,Yes,Leading representative,PC1_pos_S001
+PC1+,GO:0009753,response to jasmonic acid,19,162,8.24,7.626e-10,Yes,Yes,Yes,Yes,Leading representative,PC1_pos_S002
+PC1+,GO:0090693,plant organ senescence,17,139,8.59,5.084e-09,Yes,Yes,Yes,Yes,Leading representative,PC1_pos_S003
+PC1+,GO:0071456,cellular response to hypoxia,29,174,11.70,1.356e-19,Yes,Yes,Yes,Yes,Additional focal term; shared selected set,PC1_pos_S001
+PC1-,GO:0015979,photosynthesis,30,146,13.92,2.918e-22,Yes,Yes,Yes,Yes,Leading representative,PC1_neg_S001
+PC1-,GO:0019684,"photosynthesis, light reaction",22,103,14.47,8.304e-17,Yes,Yes,Yes,Yes,Leading representative,PC1_neg_S002
+PC1-,GO:0006091,generation of precursor metabolites and energy,29,274,7.17,4.749e-14,Yes,Yes,Yes,Yes,Leading representative,PC1_neg_S003
+PC2+,GO:0009611,response to wounding,21,192,7.26,6.189e-10,Yes,Yes,Yes,Yes,Leading representative,PC2_pos_S001
+PC2+,GO:0007623,circadian rhythm,15,119,8.37,8.507e-08,Yes,Yes,Yes,Yes,Leading representative,PC2_pos_S002
+PC2+,GO:0009408,response to heat,17,215,5.25,4.955e-06,Yes,Yes,Yes,Yes,Leading representative,PC2_pos_S003
+PC2-,GO:0042440,pigment metabolic process,21,135,10.81,2.648e-13,Yes,Yes,Yes,Yes,Leading representative,PC2_neg_S001
+PC2-,GO:0046148,pigment biosynthetic process,19,105,12.57,3.572e-13,Yes,Yes,Yes,Yes,Leading representative,PC2_neg_S002
+PC2-,GO:0009812,flavonoid metabolic process,15,73,14.28,6.065e-11,Yes,Yes,Yes,Yes,Leading representative,PC2_neg_S003
+PC2-,GO:0007623,circadian rhythm,9,119,5.26,4.115e-03,Yes,Yes,Yes,Yes,Additional focal term,PC2_neg_S019

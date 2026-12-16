@@ -1,0 +1,158 @@
+{
+  "go_export_id": "20261110T211825_380536Z",
+  "source_analysis_run_id": "20261110T201057_962794Z",
+  "created_at_utc": "2026-11-10T21:18:26.166179+00:00",
+  "status": "Candidate selection archived; enrichment not performed",
+  "go_annotation_file_inspected": {
+    "filename": "ATH_GO_GOSLIM.txt",
+    "sha256": "391122a719731ecb24df8ee494c7a3ac5bbd647741690517b2f775b98a44b5d1",
+    "used_for_candidate_selection": false
+  },
+  "exported_files": [
+    {
+      "file": "inputs/background_P0.txt",
+      "size_bytes": 189475,
+      "sha256": "1b9f5905f5881349e7d0717b1dc49157507fe1d8c5bbf5d94bc2467417c4bb0c"
+    },
+    {
+      "file": "inputs/candidate_list_summary.csv",
+      "size_bytes": 1019,
+      "sha256": "d8d210ddeb907eeb9c655acc5bd07992a0c4cc42a82d42c100e9f9a5dc52fcfd"
+    },
+    {
+      "file": "inputs/gene_list_policy.json",
+      "size_bytes": 1092,
+      "sha256": "c3d9cda6d91d77e827c36f89d1cca888df6c86c7e3f54af89412ec5c3f0bb579"
+    },
+    {
+      "file": "inputs/P0_gene_pool.csv",
+      "size_bytes": 1187836,
+      "sha256": "6315f13d6af07e1b08334846b2497998b09f9c16f8612a5f2d66fa5f2a11d179"
+    },
+    {
+      "file": "inputs/PC1_neg_top100.txt",
+      "size_bytes": 1100,
+      "sha256": "79ca34d3204e57c4202ff939f51458079b176b576db3e9758a4dc2588ab6fc9f"
+    },
+    {
+      "file": "inputs/PC1_neg_top100_details.csv",
+      "size_bytes": 4919,
+      "sha256": "e765734961819eb1c0eff3337a17c63c3cd50822830bac0a140c67b82b3cba3a"
+    },
+    {
+      "file": "inputs/PC1_neg_top250.txt",
+      "size_bytes": 2750,
+      "sha256": "3dc8e8192d3e29c9aebc623a373cb6af129b592a1f62dc466ff57df005940282"
+    },
+    {
+      "file": "inputs/PC1_neg_top250_details.csv",
+      "size_bytes": 12406,
+      "sha256": "5d353e912ac41a88b646c6766818ce5d7f993bdfdcab97a847d8739d1ff3fb1b"
+    },
+    {
+      "file": "inputs/PC1_neg_top500.txt",
+      "size_bytes": 5500,
+      "sha256": "f21d87c5bd8ec1168400bd0fce96dee6d681b5d7d8126ed8343ae7f775cb6840"
+    },
+    {
+      "file": "inputs/PC1_neg_top500_details.csv",
+      "size_bytes": 24878,
+      "sha256": "559600df2953fee59c59f10e4fb7022e09d418b9ffc0386289d72cd8a788c38a"
+    },
+    {
+      "file": "inputs/PC1_pos_top100.txt",
+      "size_bytes": 1100,
+      "sha256": "60219150faca6720b1033efb6cea7f62742cb541da7d4dccc40deaac93322a96"
+    },
+    {
+      "file": "inputs/PC1_pos_top100_details.csv",
+      "size_bytes": 4814,
+      "sha256": "bd8af10ff8637e201d1061a6f5a903df9189a1f8c11c9ac09c28389c304b0659"
+    },
+    {
+      "file": "inputs/PC1_pos_top250.txt",
+      "size_bytes": 2750,
+      "sha256": "e42f5cbe33dba148a73e5f33816cff51a7c2d31189bb3ab4101d765bafc418ed"
+    },
+    {
+      "file": "inputs/PC1_pos_top250_details.csv",
+      "size_bytes": 12153,
+      "sha256": "eda686776a305df17670f4be0c3f48664404ed1975cdce1c01bc8800e5c8b517"
+    },
+    {
+      "file": "inputs/PC1_pos_top500.txt",
+      "size_bytes": 5500,
+      "sha256": "bdff837d4240b2d36c886490fd9d6b17890c00d5e7a7857f4b572833143495e9"
+    },
+    {
+      "file": "inputs/PC1_pos_top500_details.csv",
+      "size_bytes": 24374,
+      "sha256": "047bbcbe8c0687955afbafb264ec2ed272f65fe46a589a76ffa10278eef73c59"
+    },
+    {
+      "file": "inputs/PC2_neg_top100.txt",
+      "size_bytes": 1100,
+      "sha256": "5bb3f1bcea499bcd5033304112dd19b8b1bae92b52848e740418573fb904645f"
+    },
+    {
+      "file": "inputs/PC2_neg_top100_details.csv",
+      "size_bytes": 4915,
+      "sha256": "66b3e5270e84f598e640b094740f37462486590e2a609b1f68d2aebe0bebfeb0"
+    },
+    {
+      "file": "inputs/PC2_neg_top250.txt",
+      "size_bytes": 2750,
+      "sha256": "a51078afebf381b22321fbfb0d1853414a7f03b17c3bcb467cd746fd6bab131d"
+    },
+    {
+      "file": "inputs/PC2_neg_top250_details.csv",
+      "size_bytes": 12397,
+      "sha256": "458b8e86cb07c20bf25607336f8160f951eb373683e1141b1e7866ed9788cd0f"
+    },
+    {
+      "file": "inputs/PC2_neg_top500.txt",
+      "size_bytes": 5500,
+      "sha256": "1adf3575601aacaf368bee080919cc09cbdf1964ba70da8e15f0790fc7abf163"
+    },
+    {
+      "file": "inputs/PC2_neg_top500_details.csv",
+      "size_bytes": 24860,
+      "sha256": "94811c7ec5057237e0433e503d84eed58ef74aa0274fd5a0ac66446c4c4b1c48"
+    },
+    {
+      "file": "inputs/PC2_pos_top100.txt",
+      "size_bytes": 1100,
+      "sha256": "ebb661b267675e261ab5c3d3d8696cd3f5d0601973adbb6cbd8a8255ab4a0ca7"
+    },
+    {
+      "file": "inputs/PC2_pos_top100_details.csv",
+      "size_bytes": 4811,
+      "sha256": "c404887d6ca98f1fb9747c97e9127b1e5659453b984061a1bd0c880a7bbdd792"
+    },
+    {
+      "file": "inputs/PC2_pos_top250.txt",
+      "size_bytes": 2750,
+      "sha256": "afe6256e965e69ddab967264bb761c68e95280a60ee4c8ffedfd14203f40350f"
+    },
+    {
+      "file": "inputs/PC2_pos_top250_details.csv",
+      "size_bytes": 12142,
+      "sha256": "486d4140b6cd755820b6bf375aa7bd4a2ed19935a2ec970fd2948fcd9bcc8435"
+    },
+    {
+      "file": "inputs/PC2_pos_top500.txt",
+      "size_bytes": 5500,
+      "sha256": "731ee21d3684605464151fafa347446ca7f021fee58d8a4cf180ab9614b12f59"
+    },
+    {
+      "file": "inputs/PC2_pos_top500_details.csv",
+      "size_bytes": 24362,
+      "sha256": "dc6072a9fa5fad115c32f45ac39f2e24c533c44ca4ef95309e2a1b87e0cf4e14"
+    },
+    {
+      "file": "inputs/PC_orientation.csv",
+      "size_bytes": 235,
+      "sha256": "edf08c345675c43254648d418794802bd5bc90337662d28f46af06cc18cc501a"
+    }
+  ]
+}

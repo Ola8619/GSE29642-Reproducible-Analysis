@@ -1,0 +1,17 @@
+{
+  "baseline_GO_directory": "D:\\Postdoc_Research\\GSE29642_Analysis.Botrytis_TimeCourse\\GSE29642_GitHub\\02_Analysis_Outputs\\GO_Analysis\\20261110T211825_380536Z",
+  "rerun_GO_directory": "D:\\GSE29642_reruns\\r_20261112T171641_768006Z\\GO_Analysis\\20261112T172729_238100Z",
+  "execution_directory": "D:\\GSE29642_reruns\\r_20261112T171314_213112Z\\execution_20261112T172621_116398Z",
+  "rtol": 1e-10,
+  "atol": 1e-12,
+  "compared_files": 148,
+  "files_requiring_review": 0,
+  "scope": "Frozen gene lists, CSV outputs in the specified areas, and archived gProfiler request/response/manifest.",
+  "not_compared": [
+    "Rendered figure appearance",
+    "RDS internal objects",
+    "Outputs outside the GO run directory",
+    "Historical raw-input fingerprints"
+  ],
+  "final_freeze_certified": false
+}

@@ -1,0 +1,10 @@
+Purpose: display and interpretation only
+Input: pooled BH <= 0.05 and Count >= 3
+Method: clusterProfiler::simplify
+Similarity: Wang
+Cutoff: 0.70
+Selection column: BH_across_four_lists
+Selection function: min
+clusterProfiler: 4.16.0
+GOSemSim: 2.34.0
+GO.db: 3.21.0

@@ -1,0 +1,6 @@
+Ontology,List,Reportable_terms,Distinct_contributing_genes
+CC,PC1_neg_top250,27,104
+CC,PC2_neg_top250,4,21
+CC,PC2_pos_top250,1,8
+MF,PC1_neg_top250,1,5
+MF,PC2_neg_top250,1,9

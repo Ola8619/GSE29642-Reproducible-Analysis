@@ -1,0 +1,3 @@
+Ontology,List,Target_GO_ID,Target_description,Gene_ID,Probe_ID,Annotation_status,Has_exact_match,Has_descendant_match,Matching_TAIR_GO_IDs,Matching_evidence_codes,Matching_relations,Has_TAIR_term_absent_from_installed_GO,Has_relation_requiring_review
+BP,PC1_pos_top250,GO:0009753,Response to jasmonic acid,AT1G06620,CATMA1a05650,Unresolved by this comparison,False,False,,,,False,False
+BP,PC2_pos_top250,GO:0007623,Circadian rhythm,AT1G28050,CATMA1A26240,Unresolved by this comparison,False,False,,,,False,False

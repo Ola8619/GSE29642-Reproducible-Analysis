@@ -1,0 +1,25 @@
+Time (h),Derived_ZT,Scheduled_light_state,Boundary_note,Time_basis,Schedule_basis
+2,8,Light,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+4,10,Light,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+6,12,Light,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+8,14,Light,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+10,16,Dark,Scheduled lights-off boundary,Hours after inoculation,Derived from published protocol; not measured per sample
+12,18,Dark,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+14,20,Dark,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+16,22,Dark,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+18,0,Light,Scheduled lights-on boundary,Hours after inoculation,Derived from published protocol; not measured per sample
+20,2,Light,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+22,4,Light,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+24,6,Light,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+26,8,Light,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+28,10,Light,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+30,12,Light,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+32,14,Light,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+34,16,Dark,Scheduled lights-off boundary,Hours after inoculation,Derived from published protocol; not measured per sample
+36,18,Dark,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+38,20,Dark,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+40,22,Dark,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+42,0,Light,Scheduled lights-on boundary,Hours after inoculation,Derived from published protocol; not measured per sample
+44,2,Light,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+46,4,Light,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample
+48,6,Light,Within scheduled light/dark interval,Hours after inoculation,Derived from published protocol; not measured per sample

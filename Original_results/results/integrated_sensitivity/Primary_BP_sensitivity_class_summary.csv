@@ -1,0 +1,5 @@
+PC,Direction,"Supported across threshold, P2, and B3 checks",Threshold-sensitive: primary threshold only,Threshold-supported; P2 reporting criteria not met,Threshold/P2-supported; B3 excluded by term size,Threshold/P2-supported; B3 reporting criteria not met
+PC1,neg,32,1,4,0,0
+PC1,pos,40,10,2,1,0
+PC2,neg,36,11,1,0,0
+PC2,pos,26,4,3,2,2

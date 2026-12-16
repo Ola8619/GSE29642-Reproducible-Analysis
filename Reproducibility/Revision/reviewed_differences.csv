@@ -1,0 +1,20 @@
+Stage,File,Difference_class,Review_justification,Disposition
+REV00,REV00_summary.json,EXECUTION_TIMESTAMP,Only timestamp_utc changed.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05A,manifest.json,INPUT_PATH,Six verified input paths relocated to staged directories.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05A,mapping_input_audit.csv,DISCOVERY_SCOPE,17 candidate rows reduced to seven explicit staged inputs.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05B,manifest.json,INPUT_PATH,Two B3 input paths changed; analytical results unchanged.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05C,historical_manifests.csv,DISCOVERY_SCOPE,Five historical candidates replaced by one verified manifest.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05C,local_FASTA_candidates.csv,DISCOVERY_SCOPE,Historical probe FASTA discovery replaced by staged reference FASTA inventory.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05C,manifest.json,INPUT_PATH,Platform file path changed.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05C,platform_candidates.csv,DISCOVERY_SCOPE,Four identical platform copies reduced to one verified copy.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05D4,database_info.txt,OPERATIONAL_LOG,Database creation time and volume path changed.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05D4,makeblastdb.log,OPERATIONAL_LOG,"Creation time, path and elapsed runtime changed.",ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05D4,manifest.json,PROVENANCE_AND_SETTINGS,Four changed output fingerprints; internal links verified.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05D4,refdb.nin,DATABASE_COMPONENT,Binary difference not decoded; complete extracted sequence content and alignment results identical.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05D4,refdb.njs,DATABASE_COMPONENT,Only last-updated timestamp changed.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05E,alignment_settings.json,PROVENANCE_AND_SETTINGS,Upstream manifest hash and execution paths changed; BLAST parameters unchanged.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05E,manifest.json,PROVENANCE_AND_SETTINGS,Alignment settings fingerprint changed consistently.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05F,manifest.json,PROVENANCE_AND_SETTINGS,Database and alignment provenance fingerprints changed consistently.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV05G,manifest.json,PROVENANCE_AND_SETTINGS,Upstream REV05F fingerprint changed consistently.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV08A,manifest.json,DOCUMENTATION_CORRECTION,FreeXL corrected to xlrd 2.0.1; extracted dataset unchanged.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE
+REV10C,manifest.json,INPUT_PATH,Three source paths changed; associated SHA256 values retained.,ACCEPTED_WITHIN_AUDITED_SCIENTIFIC_SCOPE

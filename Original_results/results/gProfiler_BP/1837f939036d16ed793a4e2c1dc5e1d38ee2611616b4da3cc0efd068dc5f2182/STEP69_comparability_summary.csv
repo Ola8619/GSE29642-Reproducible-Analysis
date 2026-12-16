@@ -1,0 +1,5 @@
+List,Effective_query,Effective_background,Returned_terms,Returned_size_10_500,Service_FDR05_size10_500_Count3
+PC1_neg_top250,201,13160,986,734,44
+PC1_pos_top250,192,13160,858,637,87
+PC2_pos_top250,202,13160,996,740,60
+PC2_neg_top250,197,13160,1097,814,67

@@ -1,0 +1,62 @@
+# GSE29642 — approved small inputs only; larger source data stay local.
+/Data/*
+!/Data/MetaData.xlsx
+!/Data/gprofiler_archive/
+/Data/gprofiler_archive/*
+!/Data/gprofiler_archive/request.json
+!/Data/gprofiler_archive/response.json
+!/Data/gprofiler_archive/retrieval_manifest.json
+
+# Analysis outputs, manuscript work, local logs and reruns.
+/02_Analysis_Outputs/
+/Manuscript_Preparation/
+/reproducibility_reruns/
+/GSE29642_reruns/
+/GSE29642_RELEASE_UPLOAD/
+/.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*_executed.ipynb
+GSE29642_FULL_WORKING_BACKUP.ipynb
+GSE29642_PRE_CLEANUP.ipynb
+GSE29642_GitHub_REVIEW_DRAFT.ipynb
+
+# Python, Conda, editor state and secrets.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+.conda/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Revision workflow: external reference inputs.
+/Revision/Inputs/GSE29642_series_matrix.txt
+/Revision/Inputs/GPL10840_table.txt
+/Revision/Inputs/ATH_GO_GOSLIM.txt
+/Revision/Inputs/Araport11_GFF3_genes_transposons.20240331.gff
+/Revision/Inputs/Arabidopsis_thaliana.TAIR10.cdna.all.fa.gz.part
+/Revision/Inputs/Arabidopsis_thaliana.TAIR10.ncrna.fa.gz.part
+/Revision/Inputs/plcell_v24_9_3530_s1.zip
+
+# Generated revision runtime outputs.
+/Revision/03_Major_Revision_Outputs/
+/Revision/04_Publication_Outputs/
+/Revision/reproducibility_reruns/
+/GSE29642_FINAL_RELEASE/
+
+# Local Jupyter and Anaconda state.
+**/.virtual_documents/
+**/anaconda_projects/

@@ -1,0 +1,5 @@
+PC,Direction,Not present in returned results,Returned; outside comparison size limits,Returned; service FDR > 0.05,Returned; service FDR > 0.05; Count < 3,Supported by g:Profiler comparison criteria
+PC1,neg,1,1,2,0,33
+PC1,pos,2,2,1,2,46
+PC2,neg,0,4,2,0,42
+PC2,pos,0,1,0,0,36

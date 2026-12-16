@@ -1,0 +1,76 @@
+Display selection:
+Three leading exact selected-gene-set representatives
+per PC-tail, ranked by original joint BH and then GO ID.
+Selection does not depend on sensitivity support.
+
+Representatives:
+GO terms sharing exactly the same selected genes within
+a PC-tail are grouped for display only. The representative
+is the term with the smallest original joint BH,
+with GO ID as a tie-breaker. Full term memberships can
+differ, and groups are not necessarily independent.
+
+Count:
+Number of contributing selected genes.
+
+Term size:
+Number of members in the effective P0 BP background.
+
+FE:
+Original fold enrichment.
+
+Adjusted P:
+Original pooled BH adjustment across 7644 primary tests.
+
+Size support:
+Reportable at Top250 and at least one alternative
+selection threshold (Top100 or Top500).
+
+P2:
+Retention under the alternative mapping policy.
+
+B3:
+Retention under the alternative background.
+
+NT:
+Not tested under B3 because of term-size eligibility.
+Not equivalent to a nonsignificant test result.
+
+GP:
+Archived g:Profiler support; not independent validation.
+
+Focal terms:
+Prespecified for this display from the manuscript's
+existing biological discussion, not prospectively
+selected before the original analysis. A focal term
+may share a selected-gene group with a representative.
+
+No new enrichment or statistical testing performed.
+
+
+Final main-table display:
+
+The table contains 12 leading representatives and
+two additional biological focal terms, corresponding
+to 13 distinct selected-gene groups.
+
+GO:0071456 and GO:0036294 share the same 29 selected
+genes but have different full term memberships.
+They should not be counted as separate selected-gene
+groups.
+
+All displayed terms happen to satisfy all four
+archived support checks. This does not imply that
+all 175 original enrichment cases were supported.
+
+The complete support summary must accompany the
+selected examples in the manuscript text or tables.
+
+Five original cases were ineligible for testing
+under B3. These are not failed significance tests.
+
+Archived sensitivity support does not establish
+independent validation or generalizability.
+
+The 175-case and 131-representative supplementary
+source tables are preserved in REV13C.

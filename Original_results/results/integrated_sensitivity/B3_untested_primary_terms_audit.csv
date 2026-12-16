@@ -1,0 +1,6 @@
+PC,Direction,ID,Description,P0_term_size,B3_term_size_recounted,Reason
+PC1,pos,GO:0006970,response to osmotic stress,439,503,Above maximum term size (500)
+PC1,pos,GO:0048827,phyllome development,460,508,Above maximum term size (500)
+PC2,pos,GO:0006970,response to osmotic stress,439,503,Above maximum term size (500)
+PC2,pos,GO:0009737,response to abscisic acid,461,505,Above maximum term size (500)
+PC2,pos,GO:0097305,response to alcohol,468,513,Above maximum term size (500)

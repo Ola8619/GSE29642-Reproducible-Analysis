@@ -1,0 +1,10 @@
+TAIR_record_number,Gene_ID,Relation,GO_term_name,GO_ID,Aspect,GO_slim_category,Evidence_code
+6778,AT1G06620,located in,cytoplasm,GO:0005737,C,cytoplasm,ISM
+6779,AT1G06620,located in,cytoplasm,GO:0005737,C,cytoplasm,ISM
+6780,AT1G06620,enables,2-oxoglutarate-dependent dioxygenase activity,GO:0016706,F,catalytic activity,ISS
+30099,AT1G28050,acts upstream of or within,regulation of DNA-templated transcription,GO:0006355,P,other metabolic processes,TAS
+30100,AT1G28050,acts upstream of or within,regulation of DNA-templated transcription,GO:0006355,P,biosynthetic process,TAS
+30101,AT1G28050,located in,nucleus,GO:0005634,C,nucleus,ISM
+30102,AT1G28050,acts upstream of or within,regulation of DNA-templated transcription,GO:0006355,P,other cellular processes,TAS
+30103,AT1G28050,enables,DNA-binding transcription factor activity,GO:0003700,F,DNA-binding transcription factor activity,ISS
+30104,AT1G28050,acts upstream of or within,regulation of DNA-templated transcription,GO:0006355,P,nucleobase-containing compound metabolic process,TAS

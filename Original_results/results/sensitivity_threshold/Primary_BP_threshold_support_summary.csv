@@ -1,0 +1,5 @@
+PC,Direction,All three thresholds,Primary plus one alternative,Primary only
+PC1,neg,28,8,1
+PC1,pos,16,27,10
+PC2,neg,18,19,11
+PC2,pos,15,18,4

@@ -1,0 +1,9 @@
+Ontology,List,Target_GO_ID,Target_description,Expected_contributors
+BP,PC1_pos_top250,GO:0071456,Cellular response to hypoxia,29
+BP,PC1_pos_top250,GO:0009753,Response to jasmonic acid,19
+BP,PC1_pos_top250,GO:0006979,Response to oxidative stress,16
+BP,PC1_neg_top250,GO:0015979,Photosynthesis,30
+CC,PC1_neg_top250,GO:0009579,Thylakoid,69
+BP,PC2_pos_top250,GO:0007623,Circadian rhythm,15
+BP,PC2_neg_top250,GO:0007623,Circadian rhythm,9
+BP,PC2_neg_top250,GO:0009639,Response to red or far red light,20

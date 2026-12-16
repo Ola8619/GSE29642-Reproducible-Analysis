@@ -1,0 +1,5 @@
+query,Returned_terms,Service_FDR_le_005
+PC1_pos_top250,858,120
+PC1_neg_top250,986,59
+PC2_pos_top250,996,80
+PC2_neg_top250,1097,152

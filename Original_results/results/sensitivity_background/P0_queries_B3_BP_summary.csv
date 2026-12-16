@@ -1,0 +1,5 @@
+PC,Direction,Effective_query,Effective_background,Tested_terms,Reportable_terms
+PC1,neg,198,14977,2008,37
+PC1,pos,191,14977,2008,52
+PC2,neg,193,14977,2008,48
+PC2,pos,202,14977,2008,34

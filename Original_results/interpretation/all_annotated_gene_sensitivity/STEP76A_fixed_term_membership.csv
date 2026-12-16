@@ -1,0 +1,321 @@
+Gene_ID,Probe_ID,GO_ID,Theme,Selected_list,In_selected_tail,Membership_group,Expected_difference_direction
+AT1G01790,CATMA1c71011,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G01990,CATMA1a00980,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G05385,CATMA1a04290,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G09530,CATMA1a08395,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G11750,CATMA1A10755,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G14150,CATMA1A13120,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G16720,CATMA1A15690,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G22700,CATMA1A21780,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G27730,CATMA1A25965,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G29930,CATMA1c71465,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G32070,CATMA1A30410,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G43670,CATMA1A37020,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G45474,CATMA1c71642,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G50250,CATMA1A41325,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G54500,CATMA1A45640,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G55480,CATMA1A46580,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G55670,CATMA1a46750,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G60600,CATMA1A49610,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G61800,CATMA1A50880,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G64150,CATMA1A53400,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G64770,CATMA1A54080,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G64810,CATMA1A54120,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G67090,CATMA1A56390,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G67740,CATMA1A57105,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G68830,CATMA1A58230,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G71500,CATMA1A60820,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G75540,CATMA1A64870,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G76450,CATMA1c72179,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G76550,CATMA1a65750,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G76560,CATMA1A65760,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G76570,CATMA1A65770,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G77090,CATMA1A66300,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G79040,CATMA1A68150,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G01590,CATMA2a00630,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G01918,CATMA2a00970,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G05070,CATMA2c47073,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G05100,CATMA2c47074,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G05620,CATMA2a04350,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G15820,CATMA2A14720,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G20890,CATMA2A19490,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G30570,CATMA2A28820,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G30790,CATMA2b29040,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G31040,CATMA2A29210,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G34860,CATMA2a32980,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G34910,CATMA2b33030,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G40100,CATMA2A38335,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G40300,CATMA2A38570,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G45770,CATMA2A44165,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G45870,CATMA2A44260,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT2G46820,CATMA2A45270,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G03380,CATMA3a02320,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G03630,CATMA3a02553,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G04790,CATMA3a03800,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G08010,CATMA3a07270,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G09490,CATMA3a08350,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G11670,CATMA3A10615,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G12780,CATMA3c57177,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G14395,CATMA3A13660,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G15095,CATMA3A14450,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G15850,CATMA3A15240,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G16250,CATMA3A15650,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G18520,CATMA3A18110,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G18680,CATMA3A18290,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G21200,CATMA3A21050,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G22690,CATMA3A22660,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G27925,CATMA3A27725,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G46610,CATMA3A39690,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G49720,CATMA3A42740,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G50820,CATMA3c57692,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G53920,CATMA3a46865,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G55250,CATMA3A48250,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G56010,CATMA3A48980,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G56650,CATMA3A49620,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G58830,CATMA3A51840,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G60370,CATMA3a53380,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT3G62410,CATMA3A55540,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G01037,CATMA4c42721,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G02260,CATMA4a02535,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G02530,CATMA4a02840,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G04040,CATMA4a04460,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G04850,CATMA4a05420,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G09650,CATMA4a09680,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G11960,CATMA4c42240,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G18370,CATMA4A19425,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G20190,CATMA4A21440,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G22890,CATMA4c42456,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G27600,CATMA4A29210,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G27800,CATMA4A29430,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G30720,CATMA4A32330,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G30950,CATMA4A32615,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G31390,CATMA4A33070,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G33470,CATMA4A35200,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G33520,CATMA4A35246,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G35250,CATMA4A36980,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G35440,CATMA4A37130,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G35760,CATMA4A37420,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT4G37230,CATMA4A38800,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G01500,CATMA5a00560,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G01920,CATMA5a00990,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G08410,CATMA5a07710,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G08720,CATMA5c64133,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G15802,CATMA5A14080,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G24120,CATMA5A21665,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G27390,CATMA5A24800,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G35100,CATMA5A30210,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G35220,CATMA5A30360,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G39830,CATMA5A35490,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G42270,CATMA5A37990,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G44650,CATMA5A40480,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G44660,CATMA5A40490,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G52520,CATMA5A48390,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G54180,CATMA5A50100,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G54270,CATMA5A50147,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G57050,CATMA5A52795,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G59400,CATMA5A55140,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT5G66190,CATMA5c65148,GO:0015979,Photosynthesis,PC1_neg_top250,False,Outside selected tail,Botrytis < Mock
+AT1G03600,CATMA1a02490,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT1G06680,CATMA1a05720,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT1G08380,CATMA1a07360,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT1G18730,CATMA1A17780,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT1G19150,CATMA1A18195,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT1G32060,CATMA1A30400,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT1G42970,CATMA1A36300,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT1G55370,CATMA1A46480,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT1G61520,CATMA1A50605,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT1G64860,CATMA1A54165,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT1G70760,CATMA1c72090,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT1G75690,CATMA1A64990,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT2G28605,CATMA2A27030,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT2G39470,CATMA2A37740,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT3G01440,CATMA3a00420,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT3G54050,CATMA3A47000,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT3G54890,CATMA3A47845,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT3G55330,CATMA3A48330,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT3G55800,CATMA3A48770,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT3G61470,CATMA3b54606,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT4G01050,CATMA4a01230,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT4G04640,CATMA4a05180,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT4G05180,CATMA4a05840,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT4G10340,CATMA4A10365,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT4G15510,CATMA4A16240,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT4G23890,CATMA4A25670,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT5G02120,CATMA5a01195,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT5G38410,CATMA5A33960,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT5G57030,CATMA5A52776,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT5G64040,CATMA5a59535,GO:0015979,Photosynthesis,PC1_neg_top250,True,Selected,Botrytis < Mock
+AT1G01720,CATMA1a00725,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G03610,CATMA1a02500,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G07150,CATMA1a06200,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G07870,CATMA1a06870,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G09070,CATMA1a07895,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G13300,CATMA1A12300,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G13360,CATMA1A12360,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G14200,CATMA1A13190,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G18300,CATMA1A17310,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G18490,CATMA1A17540,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G19250,CATMA1A18290,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G19530,CATMA1A18560,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G21550,CATMA1A20620,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G22220,CATMA1A21340,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G23710,CATMA1A22600,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G25550,CATMA1A24250,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G26270,CATMA1A24500,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G26800,CATMA1A25020,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G28760,CATMA1A26930,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G33055,CATMA1A31370,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G34370,CATMA1A32690,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G35140,CATMA1A33270,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G43800,CATMA1A37250,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G50740,CATMA1A41790,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G53840,CATMA1A44933,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G54050,CATMA1A45150,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G55810,CATMA1c71848,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G59660,CATMA1A48690,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G59860,CATMA1a48920,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G61340,CATMA1A50390,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G63090,CATMA1c71949,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G66080,CATMA1A55340,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G66180,CATMA1A55440,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G67360,CATMA1A56680,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G68670,CATMA1A58050,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G68690,CATMA1A58070,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G68840,CATMA1A58235,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G72360,CATMA1A61600,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G72920,CATMA1c72124,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G72940,CATMA1A62160,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G74940,CATMA1A64310,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G77120,CATMA1A66320,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G78070,CATMA1A67180,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G01150,CATMA2a00253,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G13790,CATMA2c47162,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G14247,CATMA2a12750,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G15890,CATMA2A14770,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G16060,CATMA2c47210,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G18670,CATMA2A17320,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G22500,CATMA2b21020,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G26150,CATMA2A24530,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G26660,CATMA2A24990,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G33585,CATMA2a31760,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G33590,CATMA2c47572,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G36220,CATMA2a34420,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G36460,CATMA2A34710,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G40140,CATMA2A38380,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G41010,CATMA2a39370,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G41100,CATMA2c47695,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G41430,CATMA2A39795,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G42670,CATMA2A41070,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G46400,CATMA2A44770,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G46500,CATMA2A44900,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT2G47730,CATMA2A46160,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G02040,CATMA3a01030,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G02555,CATMA3a01520,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G03670,CATMA3a02580,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G05120,CATMA3a04130,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G06435,CATMA3a05540,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G07350,CATMA3a06570,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G08720,CATMA3a07533,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G10020,CATMA3a08910,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G10040,CATMA3a08930,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G13310,CATMA3A12420,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G15210,CATMA3a14565,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G18290,CATMA3A17840,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G22550,CATMA3A22540,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G23150,CATMA3A23140,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G24500,CATMA3A24390,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G47720,CATMA3A40720,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G50440,CATMA3A43510,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G52800,CATMA3A45730,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G55790,CATMA3A48760,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G55980,CATMA3A48950,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G56880,CATMA3A49870,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G58670,CATMA3A51680,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT3G60520,CATMA3a53522,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G01250,CATMA4a01430,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G01360,CATMA4a01560,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G10250,CATMA4a10295,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G11660,CATMA4c42231,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G12720,CATMA4A12860,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G17230,CATMA4A18250,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G19520,CATMA4c42398,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G19880,CATMA4c42406,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G20860,CATMA4A22370,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G22780,CATMA4A24560,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G23570,CATMA4A25410,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G24110,CATMA4A25830,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G24160,CATMA4A25880,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G24230,CATMA4A25970,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G26270,CATMA4A27800,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G27450,CATMA4A29020,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G27460,CATMA4A29030,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G27470,CATMA4A29040,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G29780,CATMA4A31410,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G30370,CATMA4A31980,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G30380,CATMA4A31990,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G30440,CATMA4A32050,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G32480,CATMA4A34220,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G33560,CATMA4A35290,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G34150,CATMA4A35980,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT4G38470,CATMA4A39970,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G03380,CATMA5a02510,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G05410,CATMA5a04585,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G12020,CATMA5c64178,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G13190,CATMA5c64213,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G15120,CATMA5A13400,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G19120,CATMA5A17530,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G19550,CATMA5A17990,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G20150,CATMA5A18590,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G20250,CATMA5A18690,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G20790,CATMA5A19330,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G20830,CATMA5c64336,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G24530,CATMA5A22130,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G24590,CATMA5A22200,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G25250,CATMA5A22960,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G26920,CATMA5A24340,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G35735,CATMA5A31080,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G39890,CATMA5A35560,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G42050,CATMA5A37770,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G42200,CATMA5A37900,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G44730,CATMA5A40560,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G45340,CATMA5A41290,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G47060,CATMA5A43070,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G47910,CATMA5A43885,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G54470,CATMA5A50320,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G58070,CATMA5A53830,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G58120,CATMA5c65017,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G62520,CATMA5c65086,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G63790,CATMA5c65112,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G64260,CATMA5A59720,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G64905,CATMA5A60340,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G66650,CATMA5A62040,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT5G66985,CATMA5A62430,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,False,Outside selected tail,Botrytis > Mock
+AT1G03220,CATMA1c71032,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT1G07135,CATMA1a06190,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT1G10140,CATMA1a09000,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT1G14540,CATMA1A13550,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT1G19020,CATMA1A18050,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT1G27730,CATMA1A25965,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT1G32928,CATMA1A31220,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT1G68620,CATMA1A58000,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT1G69890,CATMA1A59200,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT1G73010,CATMA1A62230,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT1G73500,CATMA1A62810,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT1G76600,CATMA1A65800,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT2G01180,CATMA2a00260,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT2G23270,CATMA2a21780,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT2G25735,CATMA2A24120,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT2G26560,CATMA2A24880,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT3G02550,CATMA3a01510,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT3G04640,CATMA3a03640,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT3G23170,CATMA3A23160,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT3G25250,CATMA3A25100,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT3G49780,CATMA3A42820,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT4G13395,CATMA4A13560,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT4G37710,CATMA4A39230,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT5G20230,CATMA5A18670,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT5G27420,CATMA5A24850,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT5G42380,CATMA5A38140,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT5G57220,CATMA5A52970,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT5G57510,CATMA5A53230,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock
+AT5G63130,CATMA5A58720,GO:0071456,Cellular response to hypoxia,PC1_pos_top250,True,Selected,Botrytis > Mock

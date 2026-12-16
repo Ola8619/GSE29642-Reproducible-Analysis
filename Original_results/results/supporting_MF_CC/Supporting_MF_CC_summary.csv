@@ -1,0 +1,9 @@
+Ontology,List,Input_genes,Effective_query,Effective_background,Tested_terms,Reportable_terms,Reportable_joint_MF_CC
+MF,PC1_pos_top250,250,250,17086,644,0,2
+MF,PC1_neg_top250,250,247,17086,644,1,6
+MF,PC2_pos_top250,250,249,17086,644,0,2
+MF,PC2_neg_top250,250,248,17086,644,1,1
+CC,PC1_pos_top250,250,250,17206,310,0,0
+CC,PC1_neg_top250,250,250,17206,310,27,26
+CC,PC2_pos_top250,250,250,17206,310,1,1
+CC,PC2_neg_top250,250,250,17206,310,4,0

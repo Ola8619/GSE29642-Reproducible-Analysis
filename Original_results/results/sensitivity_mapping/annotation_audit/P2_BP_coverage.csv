@@ -1,0 +1,7 @@
+"Group","Input_genes","Recognized_IDs","Unrecognized_IDs","With_BP_GOALL","With_nonroot_BP"
+"P2_PC1_background",17728,17725,3,13813,11377
+"P2_PC1_pos_top250",250,250,0,190,182
+"P2_PC1_neg_top250",250,250,0,201,191
+"P2_PC2_background",17639,17636,3,13746,11320
+"P2_PC2_pos_top250",250,250,0,202,190
+"P2_PC2_neg_top250",250,250,0,193,185

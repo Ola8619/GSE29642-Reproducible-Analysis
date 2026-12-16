@@ -1,0 +1,14 @@
+TAIR,GO,EVIDENCE,ONTOLOGY,List,Target_GO_ID,Gene_symbol,GO_term_name,Exact_target,Target_is_ancestor,Explains_target_membership,Same_gene_GO_in_TAIR_2024,Same_gene_GO_evidence_in_TAIR_2024
+AT1G06620,GO:0005634,IDA,CC,PC1_pos_top250,GO:0009753,,nucleus,False,False,False,False,False
+AT1G06620,GO:0005737,ISM,CC,PC1_pos_top250,GO:0009753,,cytoplasm,False,False,False,True,True
+AT1G06620,GO:0005829,IDA,CC,PC1_pos_top250,GO:0009753,,cytosol,False,False,False,False,False
+AT1G06620,GO:0009620,IEP,BP,PC1_pos_top250,GO:0009753,,response to fungus,False,False,False,False,False
+AT1G06620,GO:0009753,IEP,BP,PC1_pos_top250,GO:0009753,,response to jasmonic acid,True,False,True,False,False
+AT1G06620,GO:0016629,IDA,MF,PC1_pos_top250,GO:0009753,,12-oxophytodienoate reductase activity,False,False,False,False,False
+AT1G06620,GO:0016706,ISS,MF,PC1_pos_top250,GO:0009753,,2-oxoglutarate-dependent dioxygenase activity,False,False,False,True,True
+AT1G28050,GO:0003700,ISS,MF,PC2_pos_top250,GO:0007623,BBX13,DNA-binding transcription factor activity,False,False,False,True,True
+AT1G28050,GO:0005515,IPI,MF,PC2_pos_top250,GO:0007623,BBX13,protein binding,False,False,False,False,False
+AT1G28050,GO:0005634,ISM,CC,PC2_pos_top250,GO:0007623,BBX13,nucleus,False,False,False,True,True
+AT1G28050,GO:0006355,TAS,BP,PC2_pos_top250,GO:0007623,BBX13,regulation of DNA-templated transcription,False,False,False,True,True
+AT1G28050,GO:0007623,IDA,BP,PC2_pos_top250,GO:0007623,BBX13,circadian rhythm,True,False,True,False,False
+AT1G28050,GO:0008270,IEA,MF,PC2_pos_top250,GO:0007623,BBX13,zinc ion binding,False,False,False,False,False

@@ -1,0 +1,3 @@
+GO_ID,Theme,Selected_list,All_P0_term_genes,Selected_contributors,Outside_selected_tail
+GO:0071456,Cellular response to hypoxia,PC1_pos_top250,174,29,145
+GO:0015979,Photosynthesis,PC1_neg_top250,146,30,116

@@ -1,0 +1,7 @@
+GO_ID,Theme,Group,Gene_count,Window_h,Time_points,Minimum_timepoint_median_difference,Maximum_timepoint_median_difference,Minimum_expected_direction_pct,Maximum_expected_direction_pct,Timepoints_median_in_expected_direction,Timepoints_majority_in_expected_direction
+GO:0071456,Cellular response to hypoxia,All,174,22–48,14,0.4711158649999998,0.8555265014999995,71.83908045977012,77.58620689655173,14,14
+GO:0071456,Cellular response to hypoxia,Selected,29,22–48,14,2.24368075,3.5627539000000006,100.0,100.0,14,14
+GO:0071456,Cellular response to hypoxia,Outside selected tail,145,22–48,14,0.2893647900000005,0.6190737900000016,66.20689655172414,73.10344827586206,14,14
+GO:0015979,Photosynthesis,All,146,22–48,14,-1.5529241135000005,-0.5557644430000002,76.02739726027397,86.98630136986301,14,14
+GO:0015979,Photosynthesis,Selected,30,22–48,14,-3.2140865915,-1.02538663,100.0,100.0,14,14
+GO:0015979,Photosynthesis,Outside selected tail,116,22–48,14,-1.216648159,-0.3871196569999995,69.82758620689656,83.62068965517241,14,14

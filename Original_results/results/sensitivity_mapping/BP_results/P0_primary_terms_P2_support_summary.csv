@@ -1,0 +1,5 @@
+PC,Direction,Retained in P2,Tested; did not pass P2 reporting criteria,Not tested in P2
+PC1,neg,33,4,0
+PC1,pos,51,2,0
+PC2,neg,47,1,0
+PC2,pos,32,5,0

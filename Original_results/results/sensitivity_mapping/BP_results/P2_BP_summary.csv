@@ -1,0 +1,5 @@
+PC,Direction,Effective_query,Effective_background,Tested_terms,BH_within_list_05,BH_across_four_05,Reportable_Count3
+PC1,neg,201,13813,1945,33,38,38
+PC1,pos,190,13813,1945,64,60,60
+PC2,neg,193,13746,1937,56,55,55
+PC2,pos,202,13746,1937,31,33,33

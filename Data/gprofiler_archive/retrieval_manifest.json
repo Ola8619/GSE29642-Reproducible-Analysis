@@ -1,0 +1,13 @@
+{
+  "endpoint": "https://biit.cs.ut.ee/gprofiler/api/gost/profile/",
+  "retrieved_utc": "2026-10-25T14:48:27.129984+00:00",
+  "request_sha256": "1837f939036d16ed793a4e2c1dc5e1d38ee2611616b4da3cc0efd068dc5f2182",
+  "response_sha256": "10bf9fa179d78c7d32ece5637db259711ba088240d1c02f28ca54105eb5b6a03",
+  "background_genes": 17225,
+  "query_sizes": {
+    "PC1_pos_top250": 250,
+    "PC1_neg_top250": 250,
+    "PC2_pos_top250": 250,
+    "PC2_neg_top250": 250
+  }
+}

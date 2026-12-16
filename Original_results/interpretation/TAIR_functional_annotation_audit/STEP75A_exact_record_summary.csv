@@ -1,0 +1,9 @@
+List,Target_GO_ID,Description,Primary_contributors,Genes_present_in_TAIR,Genes_with_exact_target_record,Genes_with_exact_nonND_record,Exact_record_evidence_codes
+PC1_pos_top250,GO:0071456,Cellular response to hypoxia,29,29,29,29,HEP;IEP
+PC1_pos_top250,GO:0009753,Response to jasmonic acid,19,19,11,11,IEP;IMP
+PC1_pos_top250,GO:0006979,Response to oxidative stress,16,16,12,12,IEA;IEP;IMP;TAS
+PC1_neg_top250,GO:0015979,Photosynthesis,30,30,7,7,IEA;IMP
+PC1_neg_top250,GO:0009579,Thylakoid,69,69,32,32,HDA;IDA
+PC2_pos_top250,GO:0007623,Circadian rhythm,15,15,11,11,IDA;IEP;IMP;TAS
+PC2_neg_top250,GO:0007623,Circadian rhythm,9,9,8,8,IEA;IEP;IGI;IMP;NAS;TAS
+PC2_neg_top250,GO:0009639,Response to red or far red light,20,20,1,1,IEP

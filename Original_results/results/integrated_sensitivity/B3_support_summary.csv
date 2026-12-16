@@ -1,0 +1,5 @@
+PC,Direction,Retained in B3,Tested; did not pass B3 reporting criteria,Not tested in B3
+PC1,neg,37,0,0
+PC1,pos,51,0,2
+PC2,neg,48,0,0
+PC2,pos,31,3,3

@@ -1,0 +1,5 @@
+"List","Input_genes","Effective_query","Effective_background","Tested_terms","BH_within_list_05","BH_across_four_05","Reportable_Count3"
+"PC1_pos_top250",250,191,13412,1911,57,53,53
+"PC1_neg_top250",250,198,13412,1911,36,37,37
+"PC2_pos_top250",250,202,13412,1911,34,37,37
+"PC2_neg_top250",250,193,13412,1911,49,48,48

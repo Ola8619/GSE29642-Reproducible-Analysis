@@ -1,0 +1,33 @@
+{
+  "checkpoint_id": "GO_verified_20261112T180125_012364Z",
+  "created_utc": "20261112T180125_012364Z",
+  "status": "Verified GO output checkpoint",
+  "baseline_GO_directory": "D:\\Postdoc_Research\\GSE29642_Analysis.Botrytis_TimeCourse\\GSE29642_GitHub\\02_Analysis_Outputs\\GO_Analysis\\20261110T211825_380536Z",
+  "rerun_GO_directory": "D:\\GSE29642_reruns\\r_20261112T171641_768006Z\\GO_Analysis\\20261112T172729_238100Z",
+  "fresh_kernel_execution": "Completed",
+  "exactly_reproduced_files": 148,
+  "unchanged_baseline_inventory_files": 227,
+  "verified_outputs_manifest_sha256": "7202f09691ab78bf5136210099500114ec53b9c18ddc272fcac42d3e07cb111d",
+  "executed_notebook": "D:\\GSE29642_reruns\\r_20261112T171314_213112Z\\execution_20261112T172621_116398Z\\GSE29642_rerun_executed.ipynb",
+  "executed_notebook_sha256": "b175b38a961dc0343fa9a9ec12fe45b2459f715dcbf904a13fb0347c74557559",
+  "scope": [
+    "The 148 files enumerated in verified_outputs_SHA256.csv",
+    "Primary BP numerical verification completed in STEP 77B",
+    "Scoped TAIR annotation audit completed in STEP 75",
+    "Descriptive selection sensitivity completed in STEP 76"
+  ],
+  "limits": [
+    "gProfiler used its archived response, not a new service retrieval.",
+    "Rendered figure appearance and RDS internals were not compared.",
+    "Outputs outside the GO run directory were not included in STEP 77I.",
+    "Same-environment reproducibility, not cross-platform validation.",
+    "No independent biological or physiological validation is claimed."
+  ],
+  "post_freeze_workflow": [
+    "STEP 78: literature comparison and novelty documentation",
+    "STEP 79: manuscript figures, tables and supplements",
+    "STEP 80: manuscript documentation",
+    "Repository release: documentation, data availability and privacy review"
+  ],
+  "change_policy": "Preserve this checkpoint. Any subsequent analytical change requires a documented revision and relevant verification."
+}

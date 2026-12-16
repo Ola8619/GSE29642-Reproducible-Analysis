@@ -1,0 +1,25 @@
+{
+  "analytical_stages": 32,
+  "executed_code_cells": 38,
+  "baseline_files": 181,
+  "byte_identical_files": 162,
+  "reviewed_nonidentical_files": 19,
+  "missing_files": 0,
+  "additional_files": 0,
+  "unresolved_scientific_discrepancies": 0,
+  "blast_sequence_records_per_database": 54013,
+  "blast_extracted_content_identical": true,
+  "provenance_links_verified_in_REV12E2": 10,
+  "E1_comparison_SHA256": "820febb954da354c8cca50e14dd8c634cf9f1daca32fa298bddb1f8427c7b9bc",
+  "E2_report_SHA256": "65e688a755afd86bc361f4d917b44783b14dbb9c7f2706b78eb3251bed71ce45",
+  "review_method": "Explicit content-based classification of the supplied REV12E2 inspection report, followed by output fingerprint reverification.",
+  "conclusion": "Computational reproducibility demonstrated for the audited revision workflow.",
+  "limitations": [
+    "Same local software environment.",
+    "Uses staged processed inputs and archived baseline artifacts.",
+    "Not independent biological validation.",
+    "Not end-to-end reconstruction from raw measurements.",
+    "Cross-platform portability not evaluated.",
+    "Binary refdb.nin differences not decoded byte by byte."
+  ]
+}
